@@ -15,7 +15,9 @@ end
 
 begin
 
-  display()
+  # display()
+
+  Functions.giveOutPut("Generate: " + (Functions.liquidRate(Functions.getInputFromUser("Enter Total Generated Volume: "), Functions.getInputFromUser("Enter Total Time Duration: "))).to_s + " ml/Hr")
 
 rescue Exception => e
 
